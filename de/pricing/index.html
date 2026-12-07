@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang='de-DE'>
+<head>
+	<title>Yuppi</title>
+	<meta charset='utf-8'/>
+	<meta name='ngin' content='Yuppi'>
+	<meta name='generator' content='Yuppi 1.0.2'>
+	<meta http-equiv='Content-Type' content='text/html; charset=UTF-8'>
+	<meta name='viewport' content='width=device-width, initial-scale=1'>
+	<meta name='robots' content='index,follow,archive'>
+	<meta content='iTravel' name='application-name'>
+	<meta content='iTravel - Handpicked cruises, horseback escapes and luxury hotels - we fulfill your travel wish' name='description'>
+	<!-- Open Graph defintions -->
+	<meta content='website' property='og:type'>
+	<meta content='iTravel' property='og:title'>
+	<meta content='https://{your-domain}/' property='og:url'>
+	<meta content='{image-width}' property='og:image:width'>
+	<meta content='{image-height}' property='og:image:height'>
+	<meta content='https://{your-domain}/{image-name}' property='og:image'>
+	<meta content='iTravel - Handpicked cruises, horseback escapes and luxury hotels - we fulfill your travel wish.' property='og:description'>
+	<!-- Links -->
+	<link rel='canonical' href='https://{your-domain}/'>
+	<link rel='alternate' hreflang='de-DE' href='https://{your-domain}/{GB-version}'>
+	<link type='image/svg+xml' rel='icon' href='Yuppi.svg'>
+	<link rel='sitemap' type='application/xml' href='/sitemap.xml'>
+    <!--
+        Note: The integration of the Yuppi-libraries is absolutely necessary!
+    -->
+	<link rel='stylesheet' type='text/css' href='https://yy-server.onrender.com/runtime.css'>
+	<script type="text/javascript" src="https://yy-server.onrender.com/runtime"></script>
+    <!-- Integration of the local stylesheet -->
+	<link rel="stylesheet" type="text/css" href="styles.css">
+    <!-- Note: The JSON file is called up last!  -->
+	<script type="text/javascript" src="index.js"></script>
+	<script type="text/javascript">
+	document.addEventListener('DOMContentLoaded', function(e)
+    {
+		let loc = top.location, app = loc.app;
+		if (!app || app != 'Yuppi-Editor') return;
+		['menue','footer'].forEach(function(z)
+		{
+			let e; if (e = document.getElementById(z))
+			{
+				e.parentNode.removeChild(e);
+			};
+		});
+        let anchors = document.querySelectorAll('a[name="editor"]');
+        (anchors||[]).forEach(function(z)
+        {
+			let text = z.firstChild;
+			text.classList.add('before');
+			text.classList.remove('after');
+            z.setAttribute('target','_self');
+        });
+	});
+	</script>
+	<style type='text/css'>
+	.Yuppi
+	{
+		margin: 0;
+		min-height: 100vh;
+		align-items: center;
+		justify-content: center;
+	}
+	.Yuppi::before
+	{
+		top: 30%;
+		left: 50%;
+		z-index: 9;
+		content: "DEMO";
+		font-size: 22vw;
+		font-weight: 900;
+		user-select: none;
+		position: absolute;
+		letter-spacing: 0.05em;
+		color: rgba(15, 23, 42, 0.15);
+		transform: translate(-50%,-50%) rotate(-15deg);
+	}
+	</style>
+</head>
+<body>
+<!--
+	Note: Please leave the BODY area clear, because Yuppi will replace it!
+-->
+</body>
+</html>
