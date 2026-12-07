@@ -5,7 +5,7 @@ let Patterns = (function(χ)
 		atob: function(χ){return decodeURIComponent(escape(atob(χ)))},
 		btoa: function(χ){return btoa(unescape(encodeURIComponent(χ)))}
 	});
-	let baseUrl = '', Text0 = χ, Text = χ+' '+χ;
+	let Text0 = χ, Text = χ+' '+χ;
 	let viewBox = '0 0 32 32', xmlns = 'http://www.w3.org/2000/svg';
 	let Icons = {list:null,option:{fill:'white'}};
 	let Headline = 'A Nice Headline', svg = (
@@ -1333,7 +1333,7 @@ oooo Formulare
 				tagName:'source', attributes: (
 				{
 					type: 'audio/mp3', media: 'all',
-					src: [baseUrl,'medias/Coldplay-Dont-Panic.mp3'].join('/')
+					src: ['medias/Coldplay-Dont-Panic.mp3'].join('/')
 				})
 			}]
 		}]),
@@ -1361,7 +1361,7 @@ oooo Formulare
 				loop: true,
 				controls: true,
 				preload: 'metadata',
-				poster: [baseUrl,'medias/video.svg'].join('/'),
+				poster: ['medias/video.svg'].join('/'),
 				class: 'grid-12'
 			}),
 			children: [
@@ -1369,7 +1369,7 @@ oooo Formulare
 				tagName:'source', attributes: (
 				{
 					type: 'video/mp4', media: 'all',
-					src: [baseUrl,'medias/video.mp4'].join('/')
+					src: ['medias/video.mp4'].join('/')
 				})
 			}]
 		}]),
@@ -3328,14 +3328,14 @@ oooo Formulare
 					class: 'grid-12 max-height-36',
 					loop: 'true', preload: 'metadata',
 					muted: 'true', autoplay: 'true', controls: 'true',
-					poster: [baseUrl,'medias/video.svg'].join('/')
+					poster: ['medias/video.svg'].join('/')
 				}),
 				children: [
 				{
 					tagName: 'source', attributes: (
 					{
 						type: 'video/mp4', media: 'all',
-						src: [baseUrl,'medias/video.mp4'].join('/')
+						src: ['medias/video.mp4'].join('/')
 					})
 				}]
 			},
@@ -4303,7 +4303,7 @@ oooo Formulare
 						{
 							class: 'grid-03'
 						}),
-						children: asrcs([baseUrl,'medias/bild'+i+'.jpg'].join('/'))
+						children: asrcs(['medias/bild'+i+'.jpg'].join('/'))
 					});
 				})
 			}]
@@ -4358,7 +4358,7 @@ oooo Formulare
 							{
 								class: 'grid-12'
 							}),
-							children: asrcs([baseUrl,'medias/bild'+i+'.jpg'].join('/'))
+							children: asrcs(['medias/bild'+i+'.jpg'].join('/'))
 						}]
 					});
 				})
@@ -5716,7 +5716,7 @@ oooo Formulare
 								{
 									class: 'grid-12'
 								}),
-								children: asrcs([baseUrl,'medias/bild0.jpg'].join('/'))
+								children: asrcs(['medias/bild0.jpg'].join('/'))
 							}]
 						},
 						{
@@ -5795,7 +5795,7 @@ oooo Formulare
 								{
 									class: 'grid-12'
 								}),
-								children: asrcs([baseUrl,'medias/bild8.jpg'].join('/'))
+								children: asrcs(['medias/bild8.jpg'].join('/'))
 							}]
 						},
 						{
@@ -5874,7 +5874,7 @@ oooo Formulare
 								{
 									class: 'grid-12'
 								}),
-								children: asrcs([baseUrl,'medias/bild7.jpg'].join('/'))
+								children: asrcs(['medias/bild7.jpg'].join('/'))
 							}]
 						},
 						{
@@ -5968,7 +5968,7 @@ oooo Formulare
 								{
 									class: 'grid-12'
 								}),
-								children: asrcs([baseUrl,'medias/bild7.jpg'].join('/'))
+								children: asrcs(['medias/bild7.jpg'].join('/'))
 							}]
 						},
 						{
@@ -6047,7 +6047,7 @@ oooo Formulare
 								{
 									class: 'grid-12'
 								}),
-								children: asrcs([baseUrl,'medias/bild8.jpg'].join('/'))
+								children: asrcs(['medias/bild8.jpg'].join('/'))
 							}]
 						},
 						{
@@ -6126,7 +6126,7 @@ oooo Formulare
 								{
 									class: 'grid-12'
 								}),
-								children: asrcs([baseUrl,'medias/bild0.jpg'].join('/'))
+								children: asrcs(['medias/bild0.jpg'].join('/'))
 							}]
 						},
 						{
@@ -6205,7 +6205,7 @@ oooo Formulare
 								{
 									class: 'grid-12'
 								}),
-								children: asrcs([baseUrl,'medias/bild9.jpg'].join('/'))
+								children: asrcs(['medias/bild9.jpg'].join('/'))
 							}]
 						},
 						{
@@ -6299,7 +6299,7 @@ oooo Formulare
 								{
 									class: 'grid-12'
 								}),
-								children: asrcs([baseUrl,'medias/bild8.jpg'].join('/'))
+								children: asrcs(['medias/bild8.jpg'].join('/'))
 							}]
 						},
 						{
@@ -6372,7 +6372,7 @@ oooo Formulare
 								{
 									class: 'grid-12'
 								}),
-								children: asrcs([baseUrl,'medias/bild10.jpg'].join('/'))
+								children: asrcs(['medias/bild10.jpg'].join('/'))
 							}]
 						},
 						{
