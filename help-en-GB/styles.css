@@ -1,0 +1,94 @@
+
+/*
+ *	CSS style sheet definitions
+ */
+
+/*
+ * 	It's necessary using :root and :host
+ */
+:root, :host
+{
+	/*
+	 *	Support light and dark mode
+	 */
+	color-scheme: light dark;
+
+	/*
+	 *	Basic font declarations
+	 */
+	--fs-h1: 4rem;
+	--fs-text: 1rem;
+	--fs-header: 2rem;
+	--font-size: 1rem;
+	--font-family: system-ui;
+
+	/*
+	 *	Use HSL-Format for this basic colors
+	 */
+	--dark-color: 0,0%,0%;
+	--light-color: 0,0%,90%;
+	--primary-color: 0,0%,25%;
+	--secondary-color: 0,0%,90%;
+}
+
+body
+{
+	font-weight: var(--fw-300);
+	font-size: var(--font-size);
+	font-family: var(--font-family);
+	-webkit-text-size-adjust: none;
+}
+
+/*
+ *  Headers
+ */
+.yare h1
+{
+	font-size: var(--fs-h1);
+}
+
+/*
+ *	Design shape for anchor-buttons
+ */
+.content
+{
+    max-width: 16rem;
+    border-right: 1px solid #eee;
+    padding: calc(var(--fs-h1) + 4rem) 1rem 1rem 1rem;
+}
+.content a
+{
+	display: block;
+	padding: .125rem 0;
+	color: hsl(var(--dark-color));
+}
+.content a text
+{
+	--fs-text: 1rem;
+}
+.content a:active
+{
+	color: blue;
+}
+
+/*
+ *	Footer
+ */
+.yare footer
+{
+	--fs-text: 1.125rem;
+	color: hsl(var(--dark-color));
+}
+.yare footer a
+{
+	padding: .1rem 0;
+	--fs-text: 0.875rem;
+	color: hsl(var(--dark-color));
+}
+
+/*
+ *  Colors on dark mode
+ */
+@media (prefers-color-scheme: dark)
+{
+}
