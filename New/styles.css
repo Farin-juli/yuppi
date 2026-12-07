@@ -1,0 +1,167 @@
+
+/*
+ *	CSS style sheet definitions
+ */
+@font-face
+{
+	font-display: fallback;
+	font-family: 'Raleway-Regular'; 
+	src: url('font/Raleway-Regular.woff') format('woff');
+}
+
+/*
+ * 	It's necessary using :root and :host
+ */
+:root,:host
+{
+	/*
+	 *	Support light and dark mode
+	 */
+	color-scheme: light dark;
+
+	/*
+	 *	Basic font declarations
+	 */
+	--fs-text: .875rem;
+	--fs-header: 2rem;
+	--font-family: Raleway-Regular;
+
+	/*
+	 *	Use HSL-Format for this basic colors
+	 */
+	--dark-color: 0,7%,0%;
+	--light-color: 0,0%,100%;
+	--primary-color: 35,45%,90%;
+	--secondary-color: 185,32%,34%;
+}
+
+/*
+ *	Adapt font-sizes for smartphone displays
+ */
+html:is(.phone,.tablet) .override
+{
+	--fs-text: 1.25rem;
+}
+body
+{
+	font-weight: var(--fw-300);
+	font-family: var(--font-family);
+	-webkit-text-size-adjust: none;
+}
+
+/*
+ *	Language selectbox
+ */
+.yr-select
+{
+	border: 0;
+	right: -3rem;
+	font: inherit;
+	font-weight: 600;
+	position: relative;
+	background: transparent;
+}
+.yr-select option
+{
+	font: inherit;	
+}
+#yr-lang
+{
+	background-size: 1.25rem;
+	background-repeat: no-repeat;
+	background-position: left center;
+	padding: .25rem .25rem .125rem 1.5rem;
+}
+html[lang*='de-'] #yr-lang
+{
+	background-image: var(--svg-flag-de);  
+}
+html[lang*='en-'] #yr-lang
+{
+	background-image: var(--svg-flag-en);  
+}
+
+/*
+ *	Navigation
+ */
+.bc-menue
+{
+    background-color: hsl(70deg 2.94% 40%)!important;
+}
+.desktop #nav-handle
+{
+	text-align: center;
+}
+.override .nav-label .nav-icon-open svg
+{
+	stroke: hsl(var(--light-color));
+}
+.override .nav-label .nav-icon-close svg
+{
+	stroke: hsl(var(--light-color));
+}
+.override .nav-grid
+{
+	transition: all .6s ease-in-out;
+}
+.override :target .nav-grid
+{
+	height: 21rem;
+	transition: all .6s ease-in-out;
+	border: 1px solid var(--dark-light);
+}
+.override .nav-grid a.shape-nav
+{
+	color: white;
+	text-decoration: none;
+	border-bottom: 1px solid var(--dark-light);
+}
+.override .nav-grid a.shape-nav:hover
+{
+	color: var(--primary-dark);
+}
+.override text.shape-nav
+{
+	width: auto;
+	border-radius: .75rem;
+	color: var(--light-dark);
+	background-color: #880;
+	padding: .5rem 1.5rem .5rem 1rem;
+	clip-path: polygon(0 0,100% 5%,95% 100%,0% 100%);
+}
+.desktop .override .nav-grid a.shape-nav
+{
+	padding: 1rem 1.5rem;
+}
+
+/*
+ *	Design shape buttons
+ */
+.override a.shape
+{
+	border-radius: .75rem;
+	color: var(--light-dark);
+	padding: .75rem 2rem .75rem 1rem;
+	background-color: var(--secondary-dark);
+	clip-path: polygon(0 0,100% 5%,95% 100%,0% 100%);
+}
+.override a.shape:hover
+{
+	color: var(--light);
+}
+
+/*
+ *	Footer
+ */
+.override footer a
+{
+	color: inherit;
+	padding: .125rem;
+}
+
+/*
+ *	Colors on dark mode
+ */
+@media (prefers-color-scheme: dark)
+{
+}
