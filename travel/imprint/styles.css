@@ -1,0 +1,138 @@
+/*
+ *	CSS style sheet definitions
+ */
+@font-face
+{
+	font-display: fallback;
+	font-family: 'Barna-Regular';
+	src: url('font/Barna-Regular.woff2');
+}
+
+/*
+ * 	It's necessary using :root and :host
+ */
+:root,:host
+{
+	/*
+	 *	Support light and dark mode
+	 */
+	color-scheme: light dark;
+
+	/*
+	 *	Basic font declarations
+	 */
+	--fs-text: 1.125rem;
+	--fs-header: 2.25rem;
+	--font-family: Barna-Regular;
+
+	/*
+	 *	Use HSL-Format for this basic colors
+	 */
+	--dark-color: 0,7%,0%;
+	--light-color: 0,0%,100%;
+	--primary-color: 200,5%,90%;
+	--secondary-color: 210,25%,25%;
+}
+
+/*
+ *	Adapt font-sizes for smartphone displays
+ */
+:is(.phone,.tablet) .override
+{
+}
+body
+{
+    line-height: 1.25;
+	font-weight: var(--fw-300);
+	font-size: var(--font-size);
+	font-family: var(--font-family);
+	-webkit-text-size-adjust: none;
+	background-image: linear-gradient(
+		90deg, var(--primary-dark) 0%,
+		var(--primary-amid) 50%,
+		var(--primary-light) 80%);
+}
+
+/*
+ *	 Show headlines bold
+ */
+:is(h1,h2,h3,h4,h5,h6)
+{
+	font-weight: bold;
+}
+
+/*
+ *	Navigation
+ */
+.override .nav-label .nav-icon-open svg
+{
+	stroke: hsl(var(--light-color));
+}
+.override .nav-label .nav-icon-close svg
+{
+	stroke: hsl(var(--light-color));
+}
+.override .nav-grid
+{
+	transition: all .6s ease-in-out;
+}
+.override :target .nav-grid
+{
+	height: 21rem;
+	transition: all .6s ease-in-out;
+	border: 1px solid var(--dark-light);
+}
+.override .nav-grid a.shape-nav
+{
+	color: white;
+	text-decoration: none;
+	border-bottom: 1px solid var(--dark-light);
+}
+.override .nav-grid a.shape-nav:hover
+{
+	color: var(--primary-dark);
+}
+
+/*
+ *  Note: Reduced distance for desktops to display
+ *  all menu items on iPad Pro
+ */
+.desktop .override .nav-grid a.shape-nav
+{
+	padding: 1rem 1.5rem;
+}
+
+/*
+ *	Design shape buttons
+ */
+.override a.shape
+{
+	border-radius: .75rem;
+	color: var(--light-dark);
+	padding: .75rem 2rem .75rem 1rem;
+	background-color: var(--secondary-dark);
+	clip-path: polygon(0 0,100% 5%,95% 100%,0% 100%);
+}
+.override a.shape:hover
+{
+	color: var(--light);
+}
+/*
+ *	Footer
+ */
+.override footer a
+{
+	color: inherit;
+	padding: .125rem 0;
+}
+.override footer h5
+{
+	font-size: .75rem;
+}
+
+/*
+ *	Colors on dark mode
+ */
+@media (prefers-color-scheme: dark)
+{
+}
