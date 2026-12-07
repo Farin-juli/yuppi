@@ -5,7 +5,7 @@ let Patterns = (function(χ)
 		atob: function(χ){return decodeURIComponent(escape(atob(χ)))},
 		btoa: function(χ){return btoa(unescape(encodeURIComponent(χ)))}
 	});
-	let baseUrl = 'http://127.0.0.1', Text0 = χ, Text = χ+' '+χ;
+	let baseUrl = 'https://github.com/Farin-juli/yuppi', Text0 = χ, Text = χ+' '+χ;
 	let viewBox = '0 0 32 32', xmlns = 'http://www.w3.org/2000/svg';
 	let Icons = {list:null,option:{fill:'white'}};
 	let Headline = 'A Nice Headline', svg = (
