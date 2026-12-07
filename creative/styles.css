@@ -1,0 +1,181 @@
+
+/*
+ *	CSS style sheet definitions
+ */
+@font-face
+{
+	font-display: fallback;
+	font-family: 'Lato-Light';
+	src: url('font/Lato-Light.woff2');
+}
+
+/*
+ * 	It's necessary using :root and :host
+ */
+:root,:host
+{
+	/*
+	 *	Support light and dark mode
+	 */
+	color-scheme: light dark;
+
+	/*
+	 *	Basic font declarations
+	 */
+	--fs-text: 1.125rem;
+	--fs-header: 3rem;
+	--font-family: Lato-Light;
+
+	/*
+	 *	Use HSL-Format for this basic colors
+	 */
+	--dark-color: 0,0%,0%;
+	--light-color: 0,0%,100%;
+	--primary-color: 35,30%,85%;
+	--secondary-color: 40,35%,60%;
+}
+
+body
+{
+	font-weight: var(--fw-400);
+	font-size: var(--fs-text);
+	font-family: var(--font-family);
+	-webkit-text-size-adjust: none;
+}
+
+/*
+ *	Adaption for smartphone, tablet and desktop displays
+ */
+.phone
+{
+	--fs-header: 3rem;
+	--fs-text: 1.25rem;
+}
+.phone .hero teaser
+{
+	color: hsl(var(--dark-color));
+}
+:is(.desktop,.tablet) .hero teaser a
+{
+	color: hsl(var(--light-color));
+}
+
+/*
+ *	Navigation
+ */
+.override .nav-label .nav-icon-open svg
+{
+	stroke: var(--dark);
+}
+.override .nav-label .nav-icon-close svg
+{
+	stroke: var(--light-dark);
+}
+.override .nav-grid
+{
+	background: var(--dark);
+	transition: all .6s ease-in-out;
+	border: 1px solid var(--secondary-amid);
+}
+.override :target .nav-grid
+{
+	height: 19.5rem;
+	transition: all .6s ease-in-out;
+	border: 1px solid var(--secondary);
+}
+.override .nav-grid a.shape-nav
+{
+	font-weight: 600;
+	font-size: 1.125rem;
+	color: var(--light);
+	text-decoration: none;
+	background-color: var(--dark-light);
+	border: 1px solid var(--secondary-amid);
+}
+.override .nav-grid a.shape-nav:hover
+{
+	background: var(--dark-light);
+}
+
+/*
+ *	Design shape buttons
+ */
+.override a.shape
+{
+	color: hsl(var(--dark-color));
+	border: 1px solid currentColor;
+	padding: var(--padding-X) calc(2 * var(--padding-Y));
+}
+.override a.shape.bc-secondary
+{
+	border: 1px solid var(--secondary-light);
+}
+.override a.shape:hover
+{
+	color: hsl(var(--light-color));
+	background-color: hsl(var(--dark-color));
+}
+.override a.c-secondary
+{
+	color: hsl(var(--dark-color));
+}
+emphasis, a.shape text
+{
+	font-weight: 700;
+	font-size: .75rem;
+	letter-spacing: .125rem;
+	text-transform: uppercase;
+}
+
+.galery.grid-04 img
+{
+	max-width: 50%;
+}
+.galery:hover
+{
+	opacity: 1;
+	color: hsl(var(--light-color));
+	background-color: hsl(var(--dark-color));
+}
+.galery:hover a
+{
+	color: hsl(var(--light-color));
+}
+.galery:hover a:hover
+{
+	background-color: hsl(var(--secondary-color));
+}
+
+/*
+ *	Slider
+ */
+.override slider > label svg
+{
+	fill: var(--light-dark);
+}
+
+/*
+ *	Footer
+ */
+.override footer
+{
+	--fs-text: 1.125rem;
+	color: var(--dark);
+	background-color: var(--secondary-dark);
+}
+.override footer a
+{
+	color: inherit;
+	padding: .125rem 0;
+}
+.override footer h5
+{
+	font-size: .75rem;
+}
+
+/*
+ *	Colors on dark mode
+ */
+@media (prefers-color-scheme: dark)
+{
+}
