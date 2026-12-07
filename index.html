@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Yuppi GmbH</title>
+<meta charset='utf-8'/>
+<meta name='ngin' content='yare'>
+<meta name='generator' content='Yuppi 1.0.2'>
+<meta http-equiv='Content-Type' content='text/html; charset=UTF-8'>
+<script type='text/javascript'>
+(function(χ)
+{
+	switch(χ.substring(0,2))
+	{
+		case 'de': location.href = 'de/index.html'; break;
+		default: location.href = 'en/index.html'; break;
+	};
+})
+(((function()
+{
+	let sysInfo = Intl.DateTimeFormat().resolvedOptions();
+	let p, n = navigator, lang = [sysInfo.locale,n.language];
+	let mobile, agent = n.userAgent.split(' ').reverse().join(' ');
+	lang = lang.reduce((a,b)=>{return a.length>b.length?a:b},0);
+	let re = /(Android|Mac|Windows|Linux|CrOS|OpenBSD)/g;
+	let platform = (agent.match(re)||[''])[0];
+	let _ = n[p='userAgentData']||n[p='userAgent'];
+	return Object.assign((
+	{
+		userAgent: function(χ)
+		{
+			mobile = χ.indexOf('Mobile') >= 0;
+			let ri = /(\w+)\/(([\d]+)[.\d]+)/i;
+			let rig = /(\w+)\/(([\d]+)[.\d]+)/ig;
+			let p = χ.match(rig).reverse();
+			p = p[p[0].match(/Safari\/(537.36|999)/)?1:0].match(ri);
+			let [brand,version] = p.filter((χ,i)=>{return i%2?χ:0});
+			brand = brand.replace(/OPR|EdgA/g,function(χ)
+			{
+				return {OPR:'Opera',EdgA:'Edge'}[χ];
+			});
+			return {brand,version};
+		},
+		userAgentData: function(χ)
+		{
+			mobile = χ.mobile; p = new Set(['Chr','Not']);
+			let obj, b = (obj=χ.brands.filter(function(χ)
+			{
+				return !p.has(χ.brand.substr(0,3))
+			})[0]).brand;
+			obj.brand = (b.split(' ').reverse())[0];
+			return obj;
+		}
+	})[p](_),{lang,mobile,platform});
+})()).lang);
+</script>
+</head>
+<body></body>
+</html>
