@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang='de'>
+<head>
+<title>Editor</title>
+<meta charset='utf-8'/>
+<meta http-equiv='x-ua-compatible' content='ie=edge'/>
+<meta name='viewport' content='width=device-width, minimum-scale=1.0'/>
+<style type='text/css'>
+:root
+{
+	font-size: 1rem;
+}
+body
+{
+	margin: 0;
+	padding: 0;
+	width: 100%;
+	height: 100%;
+	overflow: hidden;
+	box-sizing: border-box;
+}
+.editor
+{
+	width: 100%;
+	height: 100%;
+	font-size: 1.0625rem;
+	display: inline-block;
+}
+.p-0
+{
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+}
+.p-abs
+{
+	position: absolute;
+}
+.p-rel
+{
+	position: relative;
+}
+</style>
+<script type='text/javascript'>
+let editor;
+let Init = function()
+{
+	let edit = document.getElementById('editor');
+	edit.addEventListener('click',function()
+	{
+		var code = editor.getSession().getValue();
+		//console.warn('->',code);
+	});
+}
+</script>
+</head>
+<body onload='Init()' class='p-abs p-0'>
+<section id='editor' class='editor p-rel p-0'>
+</section>
+<script src='./js/ace.js' type='text/javascript' charset='utf-8'></script>
+<script>
+    editor = ace.edit('editor');
+	editor.getSession().setMode('ace/mode/javascript');
+	editor.getSession().on('changeAnnotation',function()
+	{
+		let annot = editor.getSession().getAnnotations();
+		for (var key in annot)
+		{
+			if (annot.hasOwnProperty(key))
+			{
+				let ann = annot[key];
+console.log(ann);
+				//console.log(ann.text+'on line '+' '+ann.row);
+			}
+		};
+	});
+	editor.getSession().setValue(`
+	let reset = module.reset = function(χ)
+	{
+		map = {};
+		anchor = {};
+		if (χ) χ.forEach(function(n){set(n,n)});
+	};
+	let adapt = function(χ,ψ)
+	{
+		let elem, ǉ = anchor[χ];
+		if (ǉ && (elem = ǉ.shift()))
+		{
+			et ρ = spiχ.get(elem.ρid);
+			let href = ρ.getAttribute('href');
+			if (href) href = href.replace(χ,ψ);
+			ρ.setAttribute('href',href);
+			elem.node.setAttribute('href',href);
+		}
+		return set(χ,ψ);
+	};`);
+</script>
+</body>
+</html>
