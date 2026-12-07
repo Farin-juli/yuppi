@@ -1,0 +1,196 @@
+
+/*
+ *	CSS style sheet definitions
+ */
+@font-face
+{
+	font-display: fallback;
+	font-family: 'Raleway-Regular'; 
+	src: url('font/Raleway-Regular.woff') format('woff');
+}
+
+/*
+ * 	It's necessary using :root and :host
+ */
+:root,:host
+{
+	/*
+	 *	Support light and dark mode
+	 */
+	color-scheme: light dark;
+
+	/*
+	 *	Basic font declarations
+	 */
+	--fs-text: 1.25rem;
+	--fs-header: 1.75rem;
+	--font-family: Raleway-Regular;
+
+	/*
+	 *	Use HSL-Format for this basic colors
+	 */
+	--dark-color: 0,0%,0%;
+	--light-color: 0,0%,100%;
+	--primary-color: 50,10%,80%;
+	--secondary-color: 30,10%,50%;
+	--secondary-color: 50,20%,50%;
+}
+body
+{
+	font-weight: var(--fw-500);
+	font-size: var(--fs-text);
+	font-family: var(--font-family);
+	-webkit-text-size-adjust: none;
+}
+
+/*
+ *	Adapt font-sizes for smartphone displays
+ */
+:is(.phone,.tablet) .override
+{
+	--fs-text: 1.25rem;
+	--fs-header: 2rem;	
+}
+
+/*
+ *	Navigation
+ */
+.override .nav-grid
+{
+	background: var(--secondary-amid);
+	transition: all .6s ease-in-out;
+}
+.override .nav-grid
+{
+	background: inherit;
+}
+.override :target .nav-grid
+{
+	height: 12rem;
+	transition: all .6s ease-in-out;
+}
+.override .nav-grid a.shape-nav
+{
+	height: 3rem;
+	font-weight: 600;
+	--fs-text: 1.25rem;
+	text-decoration: none;
+	font-family: Raleway-Regular;
+	background-color: var(--secondary-dark);
+	border-bottom: 1px solid var(--dark-light);
+}
+.override .nav-grid a.shape-nav:hover
+{
+	color: white;
+	background-color: var(--secondary);
+}
+
+/*
+ *	Design shape buttons
+ */
+.override a.shape
+{
+	color: hsl(var(--dark-color));
+	background: var(--secondary-light);
+	border-radius: var(--icon-width);
+	padding: calc(.5 * var(--padding)) calc(.5 * var(--padding));
+}
+.override a.shape:after, a.shape:before
+{
+	top: 0;
+	left: 0;
+	width: 0;
+	z-index: -1;
+	content: '';
+	height: 100%;
+	position: absolute;
+}
+.override a.shape:after
+{
+	width: 100%;
+	border-radius: inherit;
+	background-color: var(--secondary-light);
+}
+.override a.shape:before
+{
+	background-color: var(--secondary-dark);
+}
+.override a.shape:has(.icon):before
+{
+	min-width: calc(2.25 * var(--utf-icon) + .25rem);
+	border-radius: calc(2 * var(--utf-icon) + .25rem);
+}
+.override a.shape:has(.icon.before):before
+{
+	width: calc(1.5 * var(--padding) + var(--icon-width));
+	border-radius: calc(1.5 * var(--padding) + var(--icon-width));
+}
+.override a.shape:hover:before
+{
+	width: 100%;
+	transition: width 1.6s cubic-bezier(.23,1,.32,1);
+}
+.override a.shape .icon:before
+{
+	margin-right: calc(.75 * var(--utf-icon));
+}
+
+
+/*
+ *	Slider
+ */
+.override slider > label svg
+{
+	fill: hsl(var(--light-color));
+}
+
+/*
+ *	Teaser underlapping background box
+ */
+.underlap-box
+{
+	position: relative;
+}
+.underlap-box:after
+{
+	right: 0;
+	bottom: 0;
+	width: 33%;
+	height: 33%;
+	content: '';
+	z-index: -1;
+	display: block;
+	position: absolute;
+	border-radius: 4px;
+}
+teaser:hover .underlap-box:after
+{
+	background-color: var(--secondary-dark);
+	transition: background-color .9s ease-in-out;
+}
+
+/*
+ *	Footer
+ */
+.override footer
+{
+	--fs-text: 1.125rem;
+	color: var(--dark);
+	background-color: var(--secondary-dark);
+}
+.override footer a
+{
+	color: inherit;
+	padding: .125rem 0;
+}
+.override footer h5
+{
+	font-size: .75rem;
+}
+
+/*
+ *	Colors on dark mode
+ */
+@media (prefers-color-scheme: dark)
+{
+}
