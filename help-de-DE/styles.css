@@ -1,0 +1,136 @@
+
+/*
+ *	CSS style sheet definitions
+ */
+
+/*
+ * 	It's necessary using :root and :host
+ */
+:root, :host
+{
+	/*
+	 *	Support light and dark mode
+	 */
+	color-scheme: light dark;
+
+	/*
+	 *	Basic font declarations
+	 */
+	--fs-h1: 4rem;
+	--fs-text: 1rem;
+	--fs-header: 2rem;
+	--font-size: 1rem;
+	--font-family: system-ui;
+
+	/*
+	 *	Use HSL-Format for this basic colors
+	 */
+	--dark-color: 0,0%,0%;
+	--light-color: 0,0%,90%;
+	--primary-color: 180,20%,60%;
+	--secondary-color: 190,15%,45%;
+}
+
+body
+{
+	font-weight: var(--fw-300);
+	font-size: var(--font-size);
+	font-family: var(--font-family);
+	-webkit-text-size-adjust: none;
+}
+
+/*
+ *	Unicode document
+ */
+.before.u1f5ce:before
+{
+	font-size: 1.25rem;
+	line-height: 1.125;
+}
+
+/*
+ *  Headers
+ */
+.yare h1
+{
+	font-size: var(--fs-h1);
+}
+
+/*
+ *	Design shape for anchor-buttons
+ */
+.content
+{
+    padding: 1rem 0 2rem 2rem;
+    border-right: 1px solid #eee;
+}
+.content :is(a,text) 
+{
+    padding: .06125rem 0;
+}
+.content a
+{
+	display: block;
+	color: hsl(var(--dark-color));
+}
+.content text
+{
+	--fs-text: 1rem;
+    font-weight: var(--fw-400);
+}
+.content a:active
+{
+	color: blue;
+}
+
+.main h2
+{
+    padding: 1rem 0 0 0;
+}
+
+.code
+{
+    background: #e7e7e7;
+    border-radius: .25rem;
+    border: 1px solid #ccc;
+}
+.explain
+{
+    --fs-text: .875rem;
+}
+
+/*
+ *	Design shape buttons
+ */
+.override a.shape
+{
+	border-radius: .25rem;
+	color: hsl(var(--light-color));
+	background: var(--secondary-dark);
+	padding: calc(.5 * var(--padding)) var(--padding);
+}
+
+/*
+ *	Footer
+ */
+.yare footer
+{
+	--fs-text: 1.125rem;
+	color: hsl(var(--dark-color));
+}
+.yare footer a
+{
+	--fs-text: 0.875rem;
+	color: hsl(var(--dark-color));
+}
+.yare footer text
+{
+    padding: unset;
+}
+
+/*
+ *  Colors on dark mode
+ */
+@media (prefers-color-scheme: dark)
+{
+}
