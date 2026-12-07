@@ -1,0 +1,927 @@
+
+self.origin = Object.keys(location).reduce(function(_,k)
+{
+	_[k] = location[k]; 
+	if (k!='origin'||location['origin']!='null');
+	else _[k] = location['protocol']+'//'; return _;
+},{})
+.origin;
+
+/*
+ *	Yare (Yet another responsive engine)
+ *
+ *	Copyright © 2024 Yare GmbH, All rights reserved
+ *
+ *	Note: The content and works published in this script 
+ *	are subject to copyright law. Reproduction, editing, 
+ *	distribution and any kind of utilization - also of 
+ *	individual parts - for personal, private or commercial
+ *	use is strictly prohibited! 
+ *
+ *	Violations and/or infringements are subject to the 
+ *	penal provisions of copyright law.
+ *
+ */
+
+/* URL of the runtime libraries */
+var Url = (
+{
+	port: '', protocol: 'https',
+	host: 'localhost', path: '/src/runtime',
+	key: 'R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs='
+});
+
+/*
+ *	The Codebook
+ */
+var Z = (
+[
+	196834737,946106546,468069083,815886586,427187535,728217246,
+	647113043,856834181,393275452,885892232,501732745,523286151,
+	488004635,478666163,504858829,225760728,174366831,867337017,
+	556905025,870933778,227914934,619690463,177238329,858683520,
+	103146259,418992575,849850420,743112208,628435568,768248052,
+	235419020,101843451,883788283,131983751,697970039,395511333,
+	559902139,198318941,176963480,629216705,470870784,854298419,
+	330892353,546878645,596537146,595923763,224870315,340040298,
+	621280747,366951441,132856271,850530976,219854055,807258054,
+	284872150,699430123,709466103,274749593,863891507,111492133,
+	510703989,849015469,795698423,622685965,680535865,675964513,
+	270174810,259259008,626591270,209026500,250839398,747812068,
+	264491920,108308980,334582280,158673320,388909723,558997522,
+	205285638,708476300,458674771,607408817,796116262,580711927,
+	572212869,116856388,572883894,720740541,625410269,885853252,
+	496328466,663551159,225808418,689593614,106132753,275475742,
+	122521710,208511649,204104806,304779459,628336410,565865945,
+	670985941,303173990,564378172,661537018,125322741,591658225,
+	870563926,197459264,247645833,368479767,789194932,725420881,
+	199944023,284658138,568039483,224134878,896652632,511984859,
+	792286170,895540298,154515285,842418100,466628984,479813660,
+	692520780,188291248,724909344,498702110,517353844,240915092,
+	176704186,821147902,391405548,832667954,749148986,693447647,
+	257121205,268888066,642977396,247284766,113269379,548780693,
+	243692650,443193608,294845819,256478727,259650635,266014404,
+	177471077,124733559,716254983,725231080,494815106,285173278,
+	168845684,152778267,416469992,120399899,716744390,325719504,
+	180670030,143459068,439203498,236636380,775170767,696784122,
+	378778536,547833768,295278254,121551868,789375104,521542202,
+	456081883,387510363,641030932,455345297,571015290,579652452,
+	317288522,296210564,561868945,273691616,271189553,497794484,
+	210126153,344845492,323624341,771316326,163521148,759181220,
+	701894572,225286696,227733588,115673544,611268573,845370320
+]);
+
+!(function($)
+{
+if (!self.doc)
+/*
+ *	Note: The content and works published in this script 
+ *	are subject to copyright law. Reproduction, editing, 
+ *	distribution and any kind of utilization - also of 
+ *	individual parts - for personal, private or commercial
+ *	use is strictly prohibited! 
+ *
+ *	Violations and/or infringements are subject to the 
+ *	penal provisions of copyright law.
+ */
+!(function($)
+{
+	let $$ = ({get imported()
+	{
+		if (location.protocol == 'file:'); else setTimeout(function()
+		{
+			if (!(doc || doc.body)); else
+			{
+				if (doc.body.childElementCount);
+				else alert('hi');
+			};
+		},4999); return imported;
+	}});
+	let [A,N,F,O,Z,R,_] = [Array,Node,Function,Object,arguments[1],[]]; $[/*kernel*/(1234128189).$] = (
+	{
+		[/*load*/(1011253).$]: $$.imported, [/*lazy*/(994030).$]: imported
+	});
+	O[(952516).$]($[/*location*/(1698633989591).$])[/*reduce*/(1656747230).$](function($Z,$X)
+	{
+		let $$ = $[/*location*/(1698633989591).$]; $Z[$X] = $$[$X]; 
+		if ($X!=/*origin*/(1497399071).$||$$[/*origin*/(1497399071).$]!='null');
+		else $Z[$X] = $$[(2019378258741).$]+'//'; return $Z;
+	},
+	{})[/*origin*/(1497399071).$]!=$[/*origin*/(1497399071).$]?Z=Z[(28897).$]((X)=>{return++X}):void(0);
+	$.TN = function(χ){return {nodeType:3,content:χ}}; $.RT = function(χ,z)
+	{
+		let $ = χ[!z?/*textContent*/V[7]:/*innerHTML*/V[21]], clasped = function(χ,$)
+		{
+			return (χ||'')[/*trim*/(1388686).$]()[/*match*/(37456145).$](new RegExp('^<'+$+'.+<\/'+$+'>$','mg'));
+		};
+		if ($ && !clasped($,(1339151).$) && $[/*match*/(37456145).$](/(<[^>]+>)/g))
+		{
+			χ[/*innerHTML*/V[21]] = /*span*/(1339151).$[/*tag*/(37960).$]()+$+('/'+/*span*/(1339151).$)[/*tag*/(37960).$]();
+		};
+		return χ;
+	};
+
+	setTimeout(function()
+	{
+		let Z,T,kernel = 1234128189, K = parseInt((kernel).$,0x24);
+		console.warn('let Z[1] be ',Z=(R[7]^K),R[7].$$(Z),R[7]);
+	},999);
+
+	(_ = function(X){return (
+	[
+		/*
+		 *	Note: The content and works published in this script 
+		 *	are subject to copyright law. Reproduction, editing, 
+		 *	distribution and any kind of utilization - also of 
+		 *	individual parts - for personal, private or commercial
+		 *	use is strictly prohibited! 
+		 *
+		 *	Violations and/or infringements are subject to the 
+		 *	penal provisions of copyright law.
+		 */
+		/*0:load*/function()
+		{
+			let z = /*script*/(1714492289).$; A[/*from*/(735718).$](X[z+'s'])[/*filter*/(938243619).$](function(χ)
+			{
+				let [$0,$1] = ['Oi8=','Lw==']; return χ[/*getAttribute*/V[4]](/*src*/(37272).$) == 
+				[/*http*/(831805).$+$[/*atob*/(505019).$](/*://*/$0),/*locaolhost*/(61150810141901).$,/*src*/(37272).$,/*runtime*/(60627116678).$][/*join*/(918239).$]($[/*atob*/(505019).$](/*/*/$1));
+			})
+			[/*map*/(28897).$](function(χ)
+			{
+				X[/*querySelector*/V[31]](/*head*/(811669).$)[/*appendChild*/V[9]](/*render*/R[1](
+				{
+					[/*tagName*/[63759310214,3].$]:z,[/*src*/(37272).$]:χ[/*getAttribute*/V[4]](/*src*/(37272).$),
+					[/*onerror*/(53658308331).$]:()=>{X[/*removeChild*/V[10]](X[/*lastChild*/V[19]])},
+					[/*onload*/(1490830645).$]:()=>{$[/*kernel*/R[7].$$(Z[1]||0)] = {[/*load*/(1011253).$]:R[6],[/*lazy*/(994030).$]:R[2]}}
+				}))
+				[/*sendEvent*/V[3]](/*load*/(1011253).$);
+			});
+			return $[/*yasm*/(1600294).$] = /*render*/R[1];
+		},
+		/*1:render*/function(Z,ψ,D)
+		{
+			return Z==X?X:(Z[/*nodeType*/[1855429523186,4].$]!=3?(function()
+			{
+				Z = /*bubble*/R[4](Z); let T = Z[/*tagName*/[63759310214,3].$], NS = ns[/*has*/(22420).$](T),
+				E = !NS?/*create*/R[3](T):X[/*createElementNS*/V[30]](xmlns,T);
+				let K = O[/*keys*/(952516).$](Z); for (let Y of K)
+				{
+					let M, K = typeof(M=Z[Y])!=(1470569069).$?[]:O[/*keys*/(952516).$](M);
+					switch (Y[/*slice*/(48032798).$](0,0x8))
+					{
+						case /*attribut*/(848568052613).$: K[/*forEach*/V[26]](function(X)
+						{
+							if (X == /*style*/(48427106).$) M = style(M);
+							try {E[/*setAttributeNS*/V[43]](null,X,M[X])}
+							catch(e){E[/*setAttribute*/V[5]](X,M[X])};
+						});
+						break;
+						case /*children*/(978499574015).$: A[/*from*/(735718).$](M)[/*forEach*/V[26]](function(X)
+						{
+							let P = E[/*appendChild*/V[9]](X instanceof N?X:/*render*/R[1](X,ψ,1));
+							return !ψ?P:ψ(P);
+						});
+						break;
+						case /*addEvent*/[812750851577,3].$: K[/*forEach*/V[26]](function(X)
+						{
+							let q = typeof M[X] !== /*string*/(1743045676).$;
+							return E[Y](X,q?M[X]:(new F(/*return*/(1657494275).$+' '+M[X]))())
+						});
+						break;
+						case /*tagName*/[63759310214,3].$: break; default: E[Y] = M;
+					};
+				};
+				return RT(!ψ||D?E:ψ(E));
+			})()
+			:X[/*createTextNode*/V[28]](/*String*/(''+Z[/*content*/(27612579449).$])[/*replace*/(59662633118).$](/^[<]/g,'<z></z><')));
+		},
+		/*2:lazy*/function(ω,δ,Q,z)
+		{
+			let $ = [(61817964503).$,(35783091).$,(47841077).$]; if (!z) (function(X,Y)
+			{
+				X = δ[/*querySelectorAll*/V[32]](X)||[], Y = δ[/*querySelector*/V[31]](Y);
+				[/*orientationchange*/V[42],/*resize*/(1657432346).$][/*forEach*/V[26]]((Z)=>{self[/*addEventListener*/V[15]](Z,()=>
+				{
+					let x, y,/*html*/H = A[/*from*/(735718).$](X).top;
+					if (!(y = grid(Y[/*offsetWidth*/V[34]]))) return;
+					if (Y) Y[/*classList*/V[25]][/*replace*/(59662633118).$]((x=gexp())[1],y.g);
+					if (H && x) H[/*classList*/V[25]][/*replace*/(59662633118).$](x[0],y.s);
+				})});
+				self[/*dispatchEvent*/V[33]](new Event(/*resize*/(1657432346).$));
+			})
+			((831549).$,(544822).$);
+			let spіχ = function(χ){return χ}, test = function(χ,opts)
+			{
+				while (χ && χ.offsetParent)
+				{
+					let style = self[/*getComputedStyle*/V[40]](χ);
+					let found = style[opts.p] == opts.v;
+					if (found) break; else χ = χ[/*parentNode*/V[24]];
+				};
+				return χ[/*tagName*/[63759310214,3].$] != 'BODY';
+			};
+			let fixed = function(χ)
+			{
+				return test(χ,{p:'position',v:'fixed'});
+			};
+			let hidden = function(χ)
+			{
+				return test(χ,{p:'visibility',v:'hidden'});
+			};
+			let visible = ω.visible = function(χ)
+			{
+				if (fixed(χ)) return true;
+				if (hidden(χ)) return false;
+				let c = χ[/*getBoundingClientRect*/V[41]]();
+				let b = c.top+χ[/*offsetHeight*/V[35]];
+				let h = χ[/*innerHeight*/V[36]]||ω[/*innerHeight*/V[36]];
+				return b >= 0 && ~~c.top < h;
+			};
+			let iObserver = function(χ)
+			{
+				this.ʩ = χ; return this;
+			};
+			iObserver.prototype.observe = function(χ,donot)
+			{
+				if (donot) χ = (χ||[])[/*filter*/(938243619).$](function(χ)
+				{
+					Q[/*delete*/(810573890).$](χ); return false;
+				});
+				this[/*play*/(1194010).$] = function(χ)
+				{
+					if (Q.size){ω[/*setTimeout*/V[37]](()=>Q[/*clear*/(21153699).$](),9); return false};
+					Q[/*add*/(13441).$](χ); χ[/*sendEvent*/V[3]](/*show*/(1329296).$); return true;
+				};
+				this.ʩ(A[/*from*/(735718).$](χ)[/*map*/(28897).$](function(χ)
+				{
+					if (Q[/*has*/(22420).$](χ)) return χ;
+					χ[/*addEventListener*/V[15]](/*error*/(24810219).$, function(χ)
+					{
+						χ[/*stopPropagation*/V[38]](); Q[/*delete*/(810573890).$](this);
+						ω[/*dispatchEvent*/V[33]](new Event(/*scroll*/(1714499913).$));
+					});
+					χ[/*addEventListener*/V[15]](/*load*/(1011253).$, function(χ)
+					{
+						χ[/*stopPropagation*/V[38]]();
+						if (!this.complete) return; Q[/*delete*/(810573890).$](this);
+						ω[/*dispatchEvent*/V[33]](new Event(/*scroll*/(1714499913).$));
+					});
+					χ[/*addEventListener*/V[15]](/*show*/(1329296).$, function(e)
+					{
+						let $; e[/*stopPropagation*/V[38]]();
+						if (!($ = this[/*getAttribute*/V[4]]('data-src'))) try
+						{
+							let /*source*/S, p = this[/*parentNode*/V[24]];
+							if (p) /*source*/S = p[/*querySelectorAll*/V[32]](/*source*/(1734798830).$);
+							A[/*from*/(735718).$](/*source*/S||[])[/*forEach*/V[26]](function(elem)
+							{
+								if ($ = elem[/*getAttribute*/V[4]]('data-src'))
+								{
+									elem[/*setAttribute*/V[5]]('srcset',spіχ($));
+									delete elem[/*removeAttribute*/V[6]]('data-src');
+								};
+							});
+						}
+						catch(e){console.error(e)}
+						else this[/*setAttribute*/V[5]](/*src*/(37272).$,spіχ($));
+					});
+					return χ;
+				}));
+				return this;
+			};
+			δ[/*addEventListener*/V[15]](/*DOMContentLoaded*/V[44],function(e)
+			{
+				let /*queue*/QE = [/*scroll*/(1714499913).$,/*resize*/(1657432346).$,/*click*/(21158948).$,/*touch*/(49867937).$];
+				let $1,$2; if (δ[/*observer*/(1906402411971).$])
+				{
+					if (!$EL.size); else
+					{
+						$EL[/*forEach*/V[26]](function($)
+						{
+							for (let ψ of /*queue*/QE)
+							{
+								$[/*removeEventListener*/V[17]](ψ,$1);
+								$[/*removeEventListener*/V[17]](ψ,$2);
+							};
+						});
+						$EL[/*clear*/(21153699).$]();
+					};
+					delete δ[/*observer*/(1906402411971).$];
+				};
+				return δ[/*observer*/(1906402411971).$] = new iObserver(function(χ)
+				{
+					let /*play*/P = A[/*from*/(735718).$](δ[/*querySelectorAll*/V[32]]('.'+/*play*/(1194010).$));
+					let /*video*/Z = A[/*from*/(735718).$](δ[/*querySelectorAll*/V[32]](/*video*/(52925280).$));
+					let /*sheet*/Ss = δ[/*querySelectorAll*/V[32]]($[/*join*/(918239).$](','));
+					/*sheet*/Ss = A[/*from*/(735718).$](/*sheet*/Ss).concat([ω]);
+					let self = this; $EL = new Set([]); for (let /*sheet*/S of /*sheet*/Ss)
+					{
+						if ($EL[/*has*/(22420).$](/*sheet*/S)) break;
+						$EL[/*add*/(13441).$](/*sheet*/S); for (let ψ of /*queue*/QE)
+						{
+							/*sheet*/S[/*addEventListener*/V[15]](ψ,$1 = function()
+							{
+								χ = χ[/*filter*/(938243619).$](function(χ)
+								{
+									if (!visible(χ)) return true;
+									else return !self[/*play*/(1194010).$](χ);
+								});
+							});
+							/*sheet*/S[/*addEventListener*/V[15]](ψ,$2 = function()
+							{
+								/*play*/P[/*forEach*/V[26]](function(χ)
+								{
+									let op = visible(χ)?/*add*/(13441).$:/*remove*/(1657160042).$;
+									χ[/*classList*/V[25]][op](/*visible*/(68616527666).$);
+								});
+								/*video*/Z[/*forEach*/V[26]](function(χ)
+								{
+									let q = χ[/*getAttribute*/V[4]](/*muted*/(38389333).$);
+									let p = χ[/*getAttribute*/V[4]](/*autoplay*/(850740134938).$);
+									if (!visible(χ)) χ[/*pause*/(42496862).$](); else if (p == 'true')
+									{
+										if (q == 'true') χ[/*muted*/(38389333).$] = !(χ[/*volume*/(1915781702).$] = 0);
+										if (p = χ[/*play*/(1194010).$]())
+										{
+											p.then(()=>{}).catch((e)=>{});
+										}
+									}
+								});
+							});
+						};
+					};
+					δ[/*sendEvent*/V[3]]((21158948).$); ω.scrollBy(0,1);
+				})
+				.observe(δ[/*querySelectorAll*/V[32]](/*img*/(24136).$));
+			});
+			return δ;
+		},
+		/*3:create*/function(Z){return X.createElement(Z)},
+		/*4:bubble*/function(Z)
+		{
+			let T; return (T=Z[/*tagName*/[63759310214,3].$]) in /*spix*/R[5]?R[5][T](Z):Z;
+		},
+		/*5:spix*/(function(ω)
+		{
+			return (
+			{
+				/*slider*/[(1729182051).$]: function(Z)
+				{
+					Z[/*children*/V[20]][0][/*addEventListener*/V[15]] = (
+					{
+						keypress: function($){$[/*sendEvent*/V[3]](`click`)},
+						click: function($)
+						{
+							$[/*stopPropagation*/V[38]](); let /*sema*/S; $ = this;
+							/*sema*/S = function(χ,z){z=$.χ;$.χ=χ;return z};
+							if (/*sema*/S(!0)) return;
+							let p = $[/*parentNode*/V[24]]; p = p[/*children*/V[20]][2];
+							p[/*appendChild*/V[9]](p[/*firstChild*/V[18]]); /*sema*/S(0);
+						}
+					});
+					Z[/*children*/V[20]][1][/*addEventListener*/V[15]] = (
+					{
+						keypress: function($){$[/*sendEvent*/V[3]](`click`)},
+						click: function($)
+						{
+							$[/*stopPropagation*/V[38]](); let /*sema*/S; $ = this;
+							/*sema*/S = function(χ,z){z=$.χ;$.χ=χ;return z};
+							if (/*sema*/S(!0)) return;
+							let p = $[/*parentNode*/V[24]]; p = p[/*children*/V[20]][2];
+							p[/*firstChild*/V[18]].before(p[/*lastChild*/V[19]]); /*sema*/S(0);
+						}
+					});
+					return Z;
+				},
+				/*accordion*/[(29179087600343).$]: function(Z)
+				{
+					let id = Z[/*getAttribute*/V[4]]('id')||GID();
+					self.GIDS[/*add*/(13441).$](id=id.relabel());
+					Z[/*setAttribute*/V[5]]('id',id);
+					Z[/*children*/V[20]][/*forEach*/V[26]](function($,idx)
+					{
+						let inp = $[/*children*/V[20]][0];
+						let lab = $[/*children*/V[20]][1];
+						inp[/*setAttribute*/V[5]]('name',id);
+						inp[/*setAttribute*/V[5]]('id',id+'-'+idx);
+						lab[/*setAttribute*/V[5]]('for',id+'-'+idx);
+						lab[/*addEventListener*/V[15]] = {click:function(e)
+						{
+							let $$; e[/*stopPropagation*/V[38]]();
+							if (!($$=this[/*previousSibling*/V[23]]).checked) return;
+							e[/*preventDefault*/V[39]](); $$.checked = false;
+						}};
+					});
+					return Z;
+				},
+				/*squeeze*/[(62573087066).$]: function(Z)
+				{
+					let inp = Z[/*children*/V[20]][0];
+					let id = inp[/*getAttribute*/V[4]]('id');
+					if (self.GIDS[/*has*/(22420).$](id))
+					{
+						let n = inp[/*getAttribute*/V[4]]('name');
+						let i = 0; n = n+'-';
+						while (self.GIDS[/*has*/(22420).$](id=n+(++i)));
+						let lab = Z[/*children*/V[20]][1];
+						inp[/*setAttribute*/V[5]]('id',id);
+						lab[/*setAttribute*/V[5]]('for',id);
+						lab[/*addEventListener*/V[15]] = {click: function(e)
+						{
+							let $$; e[/*stopPropagation*/V[38]]();
+							if (!($$=this[/*previousSibling*/V[23]]).checked) return;
+							e[/*preventDefault*/V[39]](); $$.checked = false;
+						}};
+					};
+					self.GIDS[/*add*/(13441).$](id); return Z;
+				}
+			});
+		})(globalThis),
+		/*...R*/function(Z)
+		{
+			let $ = X[/*querySelector*/V[31]]((831549).$); if (Z)
+			{
+				let p = $[/*parentNode*/V[24]],/*html*/H = yasm(Z);
+				($[/*getAttributeNames*/V[22]]()||[])[/*forEach*/V[26]](function(χ)
+				{
+					H[/*setAttribute*/V[5]](χ,$[/*getAttribute*/V[4]](χ));
+				});
+				H[/*replaceChild*/V[16]]($[/*firstChild*/V[18]],H[/*firstChild*/V[18]]);
+				p[/*replaceChild*/V[16]](H,p[/*lastChild*/V[19]]);
+			};
+			R[2](globalThis,X,new Set([]));
+		},
+		(function(){return (_.toString()).$})()
+	]
+	[/*map*/(28897).$](function($){R.push($);return R[0]}))})(document)[0](); 
+})(
+/*
+ *	Global switch to handle errors
+ */
+(function($)
+{
+	$[/*async*/(18147432).$] = (function(χ)
+	{
+		return function($){return yasm(
+		{
+			[/*tagName*/[63759310214,3].$]: /*img*/(24136).$, attributes: (
+			{
+				[/*style*/(48427106).$]: {display:'none'},
+				[/*src*/(37272).$]: 'data:image/gif;base64,'+χ
+			}),
+			[/*addEventListener*/V[15]]: {[/*load*/(1011253).$]: function(e)
+			{
+				let self = this, h = setInterval(function()
+				{
+					let n = self, pn = n[/*parentNode*/V[24]];
+					if (!pn) return; else clearInterval(h);
+					if ($(pn,n)) if (pn) pn[/*removeChild*/V[10]](n);
+				},9);
+			}}
+		})};
+	})(Url[(26458).$]);
+	return $;
+})(
+
+/*
+ *	Simple mapping
+ */
+(function(_=[],$)
+{
+console.log('1',$);
+	Object.assign($,(
+	{
+		[/*ns*/(856).$]: new Set([(37420).$,(1180421).$]),
+		[/*imported*/(1459997428117).$]: function(χ){return χ},
+		[/*xmlns*/(56481832).$]: 'http://www.w3.org/2000/svg',
+		[/*grid*/(782149).$]: (function($)
+		{
+			return function(χ){if (χ==null) return $;
+			for (let e of $) if (χ == e.s || χ > e.w) return e};
+		})([
+			{w:2047,s:(48069641).$,g:'grid-12'},
+			{w:959,s:(29192697673).$,g:'grid-12'},
+			{w:480,s:(1770856229).$,g:'grid-08'},
+			{w:240,s:(42815498).$,g:'grid-04'},
+			{w:0,s:(54252305).$,g:'grid-04'}
+		]),
+		[/*gexp*/(765853).$]: (function(χ)
+		{
+			return function()
+			{
+				return (
+				{
+					0: new χ('('+[(48069641).$,(29192697673).$,(1770856229).$,(42815498).$,(54252305).$][/*join*/(918239).$]('|')+')','g'),
+					1: new χ('('+['grid-12','grid-08','grid-04'][/*join*/(918239).$]('|')+')','g')
+				});
+			};
+		})
+		(RegExp),
+		[/*style*/(48427106).$]: function($)
+		{
+			if (!$||!$[/*style*/(48427106).$]||typeof $[/*style*/(48427106).$] != /*object*/(1470569069).$);
+			else $[/*style*/(48427106).$] = $[/*style*/(48427106).$].ψ(); return $;
+		}
+	}));
+	return $;
+})(
+(function()
+{
+	Object.defineProperty(String.prototype,'$',{configurable:1,value:function(χ){return this.split(χ)}});
+})(),
+(function()
+{
+
+	let [O,S,F,A,N,G,E,C,W,I] = [Object,String,Function,Array,Number,'get','enumerable','configurable','writable',arguments];
+	let [$,U,Z] = [I[0],I[1],I[2]]; $ = atob($.$(U(0x2c))[1]).$(U(0x7c));
+	Node[/*prototype*/$[14]][/*sendEvent*/$[3]] = function(χ)
+	{
+		let $$, opts = {bubbles:true,cancelable:true}; if (!Event)
+		{
+			($$ = δ.createEvent('Event')).initEvent
+			(
+				χ, true, true, ω, 0, 0, 0, 0, 0,
+				false, false, false, false, 0, null
+			);
+		}
+		else $$ = new Event(χ,opts); this[/*dispatchEvent*/$[33]]($$);
+	};
+	O/*defineProperty*/[$[13]](N[/*prototype*/$[14]],U(Z),(
+	{
+		[E]: false, [C]: false, [G]: function(){return this[$[0]](Z)}
+	}));
+	O/*defineProperty*/[$[13]](N[/*prototype*/$[14]],'$$',(
+	{
+		[E]: false, [C]: false, value: function(χ){return (this^χ).$}
+	}));
+	O/*defineProperty*/[$[13]](globalThis,/*doc*/(17724).$,
+	{
+		[E]: false, [C]: false, [G]: function(){return document}
+	});
+	O/*defineProperty*/[$[13]](O[/*prototype*/$[14]],U(Z),
+	{
+		[E]: false, [C]: false, [G]: function()
+		{
+			self[/*kernel*/(1234128189).$].load(this)
+		}
+	});
+	O/*defineProperty*/[$[13]](O[/*prototype*/$[14]],'ψ',
+	{
+		[W]: true, [E]: false, [C]: false, value: function(χ)
+		{
+			return O[/*keys*/(952516).$](this)[/*map*/(28897).$]((k)=>{return k+':'+this[k]})[/*join*/(918239).$](';');
+		}
+	});
+	O/*defineProperty*/[$[13]](O[/*prototype*/$[14]],/*getAttribute*/$[4],
+	{
+		[W]: true, [E]: false, [C]: false,
+		value: function(χ){return !this[/*attributes*/(1099744196186980).$]?null:this[/*attributes*/(1099744196186980).$][χ]}
+	});
+	O/*defineProperty*/[$[13]](O[/*prototype*/$[14]],/*setAttribute*/$[5],
+	{
+		[W]: true, [E]: false, [C]: false, value: function(χ,ψ)
+		{
+			if (!this[/*attributes*/(1099744196186980).$]) this[/*attributes*/(1099744196186980).$] = {};
+			return this[/*attributes*/(1099744196186980).$][χ] = ψ;
+		}
+	});
+	O/*defineProperty*/[$[13]](O[/*prototype*/$[14]],/*removeAttribute*/$[6],
+	{
+		[W]: true, [E]: false, [C]: false, value: function(χ)
+		{
+			if (!(this[/*attributes*/(1099744196186980).$] && (χ in this[/*attributes*/(1099744196186980).$])));
+			else delete (this[/*attributes*/(1099744196186980).$][χ]);
+		}
+	});
+	O/*defineProperty*/[$[13]](O[/*prototype*/$[14]],/*textContent*/$[7],
+	{
+		get: function()
+		{
+			let s; return (s = function(n)
+			{
+				if (!n[/*nodeType*/$[27]])
+				{
+					let c = n[/*children*/$[20]], v = c && c.length;
+					return !v?null:c[/*map*/(28897).$]((e)=>s(e))[/*join*/(918239).$]('');
+				}
+				return n[/*content*/(27612579449).$];
+			})
+			(this);
+		},
+		set: function(χ)
+		{
+			let s; return (s = function(n)
+			{
+				if (!n[/*nodeType*/$[27]])
+				{
+					let c = n[/*children*/$[20]], v = c&&c.length;
+					return !v?void(0):s(c[0]);
+				}
+				else return n[/*content*/(27612579449).$] = χ;
+			})
+			(this);
+		}
+	});
+	O/*defineProperty*/[$[13]](O[/*prototype*/$[14]],/*insertBefore*/$[8],
+	{
+		[W]: true, [E]: false, [C]: false, value: function(χ,ψ)
+		{
+			let p; if (p = χ[/*parentNode*/$[24]])
+			{
+				let cs = p[/*children*/$[20]];
+				cs[/*splice*/(1736046878).$](cs[/*indexOf*/[40595335935,5].$](χ),1);
+			};
+			χ[/*parentNode*/$[24]] = this;
+			if (!ψ) this[/*children*/$[20]].push(χ); else
+			{
+				let cs = this[/*children*/$[20]];
+				cs[/*splice*/(1736046878).$](cs[/*indexOf*/[40595335935,5].$](ψ),0,χ);
+			};
+			return χ;
+		}
+	});
+	O/*defineProperty*/[$[13]](O[/*prototype*/$[14]],/*prepend*/(56076845161).$,
+	{
+		[W]: true, [E]: false, [C]: false, value: function(χ)
+		{
+			return this/*insertBefore*/[$[8]](χ,this[/*children*/$[20]][0])
+		}
+	});
+	O/*defineProperty*/[$[13]](O[/*prototype*/$[14]],/*appendChild*/$[9],
+	{
+		[W]: true, [E]: false, [C]: false, value: function(χ)
+		{
+			return this/*insertBefore*/[$[8]](χ)
+		}
+	});
+	O/*defineProperty*/[$[13]](O[/*prototype*/$[14]],/*removeChild*/$[10],
+	{
+		[W]: true, [E]: false, [C]: false, value: function(χ)
+		{
+			let cs = this[/*children*/$[20]]; cs[/*splice*/(1736046878).$](cs[/*indexOf*/[40595335935,5].$](χ),1);
+		}
+	});
+	O/*defineProperty*/[$[13]](O[/*prototype*/$[14]],/*getElementById*/$[11],
+	{
+		[W]: true, [E]: false, [C]: false, value: function(χ)
+		{
+			let f,s; return (s = function(χ1)
+			{
+				if (χ1[/*getAttribute*/$[4]]('id') == χ) return χ1;
+				for (let c of χ1[/*children*/$[20]]||[]) if (f=s(c)) return f;
+				return null;
+			})(this);
+		}
+	});
+	O/*defineProperty*/[$[13]](O[/*prototype*/$[14]],/*getElementsByTagName*/$[12],
+	{
+		[W]: true, [E]: false, [C]: false, value: function(χ)
+		{
+			let y = this[/*tagName*/[63759310214,3].$] && this[/*tagName*/[63759310214,3].$] == χ;
+			let l = y?[this]:[], cs = this[/*children*/$[20]]||[];
+			for (let c of cs) l = l.concat(c.getElementsByTagName(χ));
+			return l;
+		}
+	});
+	O/*defineProperty*/[$[13]](S[/*prototype*/$[14]],/*cut*/(16661).$,
+	{
+		value: function(χ)
+		{
+			χ = !χ?'.':χ; let p = this.lastIndexOf(χ);
+			if (p == -1) return [''+this,'']; else
+			{
+				return [this[/*slice*/(48032798).$](0,p),this[/*slice*/(48032798).$](p)];
+			};
+		}
+	});
+	O/*defineProperty*/[$[13]](S[/*prototype*/$[14]],/*relabel*/(59655402813).$,
+	{
+		value: function()
+		{
+			let [name,ext] = this.cut('.');
+			let num = (name[/*match*/(37456145).$](/_(\d+)$/)||['','0'])[1];
+			name = num==0?name:name[/*slice*/(48032798).$](0,-1*('_'+num).length);
+			return [name,'_'+(++num),ext][/*join*/(918239).$]('');
+		}
+	});
+	O/*defineProperty*/[$[13]](A[/*prototype*/$[14]],U(Z),(
+	{
+		[E]: false, [C]: false, [G]: function()
+		{
+			let $$ = this[1]; return ((this[0]).$).split('')[/*map*/(28897).$](function(χ,i)
+			{
+				return χ[$[$$==i?1:2]]()
+			})
+			[/*join*/(918239).$]('');
+		}
+	}));
+	O/*defineProperty*/[$[13]](S[/*prototype*/$[14]],/*tag*/(37960).$,(
+	{
+		[W]: true, [E]: false, [C]: false, value: function(){return '<'+this+'>'}
+	}));
+	O/*defineProperty*/[$[13]](S[/*prototype*/$[14]],U(Z),(
+	{
+		[E]: false, [C]: true, [G]: function()
+		{
+			let $$ = 0xfaebdaed, p = 2654435761;
+			for (let $ = 0; $ < this.length; $++)
+			{
+				$$ = Math.imul($$^this.charCodeAt($),p);
+			};
+			return ($$^$$>>>0x10)>>>0;
+		}
+	}));
+	O/*defineProperty*/[$[13]](DOMTokenList[/*prototype*/$[14]],/*contains*/(994052666872).$,
+	{
+		value: function(χ)
+		{
+			let clаss = A[/*from*/(735718).$](this)[/*join*/(918239).$](' ');
+			return clаss[/*match*/(37456145).$](χ) != null;
+		}
+	});
+	O/*defineProperty*/[$[13]](A[/*prototype*/$[14]],/*top*/(38473).$,(
+	{
+		[E]: false, [C]: false, [G]: function(){return this[this.length-1]}
+	}));
+	O/*defineProperty*/[$[13]](DOMTokenList[/*prototype*/$[14]],/*replace*/(59662633118).$,(
+	{
+		value: function(ψ,χ)
+		{
+			let $ = this;
+			let clаss = $.value[/*replace*/(59662633118).$](ψ,' '+χ+' ').split(/ +/);
+			this.value = A[/*from*/(735718).$](new Set(clаss))[/*join*/(918239).$](' ')[/*trim*/(1388686).$]();
+			return $;
+		}
+	}));
+	self.GID = (function()
+	{
+		V = $; let GIDS = self.GIDS = new Set([]); return function()
+		{
+			let $$, t = new Date().getTime(), id = 'GID:'+'x'.repeat(6);
+			let w = 6; while (GIDS[/*has*/(22420).$]($$=(id)[/*replace*/(59662633118).$](/[xy]/g,function(χ)
+			{
+				let r = ((t=Math.floor(t/w))+w*Math.random())%w|0;
+				return (χ === 'x'?r:(r&3|8))[/*toString*/$[0]](w);
+			})));
+			GIDS[/*add*/(13441).$]($$); return $$;
+		};
+	})();
+	return self;
+})
+('data:image/png;base64,dG9TdHJpbmd8dG9VcHBlckNhc2V8dG9Mb3dlckNhc2V8c2VuZEV2ZW50fGdldEF0dHJpYnV0ZXxzZXRBdHRyaWJ1dGV8cmVtb3ZlQXR0cmlidXRlfHRleHRDb250ZW50fGluc2VydEJlZm9yZXxhcHBlbmRDaGlsZHxyZW1vdmVDaGlsZHxnZXRFbGVtZW50QnlJZHxnZXRFbGVtZW50c0J5VGFnTmFtZXxkZWZpbmVQcm9wZXJ0eXxwcm90b3R5cGV8YWRkRXZlbnRMaXN0ZW5lcnxyZXBsYWNlQ2hpbGR8cmVtb3ZlRXZlbnRMaXN0ZW5lcnxmaXJzdENoaWxkfGxhc3RDaGlsZHxjaGlsZHJlbnxpbm5lckhUTUx8Z2V0QXR0cmlidXRlTmFtZXN8cHJldmlvdXNTaWJsaW5nfHBhcmVudE5vZGV8Y2xhc3NMaXN0fGZvckVhY2h8bm9kZVR5cGV8Y3JlYXRlVGV4dE5vZGV8Y3JlYXRlRWxlbWVudHxjcmVhdGVFbGVtZW50TlN8cXVlcnlTZWxlY3RvcnxxdWVyeVNlbGVjdG9yQWxsfGRpc3BhdGNoRXZlbnR8b2Zmc2V0V2lkdGh8b2Zmc2V0SGVpZ2h0fGlubmVySGVpZ2h0fHNldFRpbWVvdXR8c3RvcFByb3BhZ2F0aW9ufHByZXZlbnREZWZhdWx0fGdldENvbXB1dGVkU3R5bGV8Z2V0Qm91bmRpbmdDbGllbnRSZWN0fG9yaWVudGF0aW9uY2hhbmdlfHNldEF0dHJpYnV0ZU5TfERPTUNvbnRlbnRMb2FkZWQ=',$,0x24))),Z||[0,0]);
+
+var jfinstall = function(e)
+{
+	let w = globalThis, doc = document; if (e)
+	{
+		let src = e.src, params = [];
+		if (w.location.href && w.location.href.indexOf('?') > -1)
+		{
+			let p = w.location.href.indexOf('?')+1;
+			params = params.concat(w.location.href.substr(p).split('&'));
+		};
+		if (src && src.indexOf('?') > -1)
+		{
+			let p = src.indexOf('?')+1;
+			params = params.concat(src.substr(p).split('&'));
+			src = src.substr(0,src.indexOf('?'))
+		};
+		params.push('isIframeEmbed=1');
+		e.onload = function(){};
+		e.src = src+'?'+params[/*join*/(918239).$]('&');
+	};
+};
+(function()
+{
+	let iframe, w = globalThis, doc = document;
+	let isPermitted = function(orgUrl)
+	{
+		let url = doc.createElement('a');
+		url.href = orgUrl; let h = url.hostname||'';
+		for (let e of ['jotform.com','jotform.pro'])
+		{
+			let p = '.'.concat(e);
+			if (h[/*slice*/(48032798).$](-1*e.length-1)==p||h==e) return true;
+		};
+		return false;
+	};
+	(w.addEventListener||w.attachEvent)('message', function(e)
+	{
+		if (typeof e.data === 'object') return;
+		let args = e.data.split(':'); if (args.length > 2)
+		{
+			let d; try
+			{
+				let doc = Editor.doc;
+				iframe = doc.getElementById('jf-'+args[(args.length-1)]);
+			}
+			catch(e)
+			{
+				iframe = doc.getElementById('jf-'+args[(args.length-1)]);
+			};
+		};
+		if (!iframe) return; switch(args[0])
+		{
+			case 'scrollIntoView': iframe.scrollIntoView(); break;
+			case 'setHeight':
+			{
+				iframe.style.height = args[1]+'px';
+				let minHeight = parseInt(iframe.style.minHeight);
+				if (!isNaN(args[1]) && minHeight > parseInt(args[1]))
+				{
+					iframe.style.minHeight = args[1]+'px';
+				}
+			}; break;
+			case 'collapseErrorPage': if (iframe.clientHeight > w.innerHeight)
+			{
+				iframe.style.height = w.innerHeight+'px';
+			}
+			break;
+			case 'reloadPage': w.location.reload(); break;
+			case 'loadScript':
+			{
+				if (!isPermitted(e.origin)) break;
+				let src = args[1]+(args.length>3?':'+args[2]:'');
+				let script = doc.createElement('script');
+				script.src = src; script.type = 'text/javascript';
+				doc.body.appendChild(script);
+			}; break;
+			case 'exitFullscreen':
+			{
+				if (doc.exitFullscreen) doc.exitFullscreen();
+				else if (doc.mozCancelFullScreen) doc.mozCancelFullScreen();
+				else if (doc.mozCancelFullscreen) doc.mozCancelFullScreen();
+				else if (doc.webkitExitFullscreen) doc.webkitExitFullscreen();
+				else if (doc.msExitFullscreen) doc.msExitFullscreen();
+			}; break;
+		};
+		let cW = iframe.contentWindow, postMsg = cW && cW.postMessage;
+		if (e.origin.indexOf('jotform') > -1 && postMsg)
+		{
+			cW.postMessage(JSON.stringify(
+			{
+				type: 'urls', value: (
+				{
+					docurl: encodeURIComponent(doc.URL),
+					referrer: encodeURIComponent(doc.referrer)
+				})
+			}),'*');
+		}
+	},
+	false);
+})();
+(function(ω,vp)
+{
+	let c = 'content', dim = function(χ)
+	{
+		let ms = document.getElementsByTagName('meta');
+		Array.from(ms||[]).filter(function(e)
+		{
+			return e.getAttribute('name') == 'viewport'
+		})
+		[/*map*/(28897).$](function(e)
+		{
+			let a = e.getAttribute(c||'').split(',');
+			e.setAttribute(c,a[/*map*/(28897).$](function(e)
+			{
+				let w = e.split('='), k = w[0], v = w[1];
+				w[1] = k.match('initial-scale')?χ:v;
+				return w[/*join*/(918239).$]('=');
+			})
+			[/*join*/(918239).$](','));
+		});
+	};
+	doc.whenLoaded = function($)
+	{
+		let event = 'DOMContentLoaded';
+		try {this.addEventListener(event,$)}
+		catch(e){console.error(e)};
+	};
+	doc.addEventListener('DOMContentLoaded',function(e)
+	{
+		e.stopPropagation(); location.hash = '';
+		doc.body.addEventListener('click',function(e)
+		{
+			if (doc.activeElement.tagName == 'A');
+			else location.hash = '#dummy';
+		});
+		ω[/*setTimeout*/[2885511138894677,3].$](function()
+		{
+			doc.body.click();
+		},999);
+	});
+	ω.landscape = function()
+	{
+		return (vp.width/vp.height) > 1;
+	};
+	ω.addEventListener(/*resize*/(1657432346).$,function()
+	{
+		if (vp.width < 960 || vp.width > 1280);
+		else dim(landscape()?0.618:1);
+	});
+})
+(globalThis,visualViewport);
+})(function()
+{
+	return String.fromCodePoint.apply(null,arguments)
+});
