@@ -8654,7 +8654,7 @@ oooo Formulare
 							tagName: 'a', attributes: (
 							{
 								tabindex: 0, rel: 'noopener',
-								target: '_self', href: 'info@...',
+								target: '_self', href: 'mailto:info@...',
 								class: 'grid-04 display-block'
 							}),
 							children: [
@@ -9061,7 +9061,7 @@ oooo Formulare
 							{
 								tabindex: 0,
 								class: 'grid-04 display-block',
-								href: 'info@{domain}',
+								href: 'mailto:info@{domain}',
 								rel: 'noopener',
 								target: '_self'
 							}),
