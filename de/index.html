@@ -32,6 +32,29 @@
 	<link rel='stylesheet' type='text/css' href='styles.css'>
     <!-- Note: The JSON file is called up last!  -->
 	<script type='text/javascript' src='index.js'></script>
+	<style type='text/css'>
+	.Yuppi
+	{
+		margin: 0;
+		min-height: 100vh;
+		align-items: center;
+		justify-content: center;
+	}
+	.Yuppi::before
+	{
+		top: 40%;
+		left: 60%;
+		z-index: 9;
+		font-size: 8vw;
+		font-weight: 900;
+		user-select: none;
+		position: absolute;
+		letter-spacing: 0.05em;
+		content: "AI-Ready Format";
+		color: rgba(85, 23, 42, 0.6);
+		transform: translate(-50%,-50%) rotate(-15deg);
+	}
+	</style>
 </head>
 <body>
 <!--
